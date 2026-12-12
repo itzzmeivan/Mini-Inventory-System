@@ -147,4 +147,4 @@ As required in Section 7 of the project instructions, our group used an AI assis
 Our group reviewed the program, ran it ourselves, and studied each function so we can explain, trace, debug, and modify the code during the defense.
 
 The AI help our group to create this project, we used chat gpt for brainstorming and Claude AI for creating this whole project. Also we study the Claude AI give to us and be prepared for defense day.
->>>>>>> c3745fd (ADD ALL FILES, PYCACHE, FLOWCHART AND PSEUDOCODE OF THE SYSTEM)
+> c3745fd (ADD ALL FILES, PYCACHE, FLOWCHART AND PSEUDOCODE OF THE SYSTEM)
